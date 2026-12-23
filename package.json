@@ -1,0 +1,12 @@
+{
+  "name": "her-eyes-audio-reactive",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Cinematic audio-reactive ASCII web experience built around Massive Attack - Angel and her.mp4",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "serve": "npx serve ."
+  }
+}
